@@ -1,5 +1,5 @@
 # Notes-App-Kotlin
-A Simple Material Design Notes taking application built with Kotlin for #30DaysOfKotlin.
+A Simple Material Design Notes taking application built with Kotlin 
 
 Notes App is a simple app developed to take notes Quickly
 
